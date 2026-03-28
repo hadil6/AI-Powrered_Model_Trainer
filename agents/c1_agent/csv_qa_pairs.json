@@ -1,0 +1,153 @@
+[
+    {
+        "chunk_id": 2,
+        "text_context": "During the recent deployment of microservice v2.4, an unexpected connectivity issue occurred between the front-end API gateway and the authentication service. The root cause was identified as a misconfigured environment variable related to the internal service mesh routing. A hotfix was deployed within 15 minutes, restoring full functionality to all affected users.",
+        "qa_pairs": [
+            {
+                "question": "What kind of issue occurred during the deployment of microservice v2.4?",
+                "answer": "An unexpected connectivity issue between the front-end API gateway and the authentication service."
+            },
+            {
+                "question": "What was the root cause of the connectivity issue?",
+                "answer": "A misconfigured environment variable related to the internal service mesh routing."
+            },
+            {
+                "question": "How long did it take to deploy a hotfix to resolve the issue?",
+                "answer": "Within 15 minutes, restoring full functionality to all affected users."
+            }
+        ]
+    },
+    {
+        "line_id": 1,
+        "text_context": "The Kubernetes pod frontend-webapp-deploy-5c99b-xyz has crashed repeatedly with an OutOfMemoryKilled error. The assigned limit of 512Mi was exceeded during the load testing phase today. Please increase the memory requests and limits in the deployment yaml.",
+        "embedding": null,
+        "qa_pairs": [
+            {
+                "question": "What is the issue with the Kubernetes pod frontend-webapp-deploy-5c99b-xyz?",
+                "answer": "The pod has crashed repeatedly due to an OutOfMemoryKilled error."
+            },
+            {
+                "question": "Why did the pod crash during load testing?",
+                "answer": "The assigned memory limit of 512Mi was exceeded, causing the crash."
+            },
+            {
+                "question": "What is the recommended solution for this issue?",
+                "answer": "Increase the memory requests and limits in the deployment yaml."
+            }
+        ]
+    },
+    {
+        "line_id": 2,
+        "text_context": "CI/CD Jenkins pipeline failed at the build stage for commit 8a9b2c. The Docker image build process encountered an error while pulling the base node:18-alpine image due to network timeout reaching the Docker Hub registry.",
+        "embedding": null,
+        "qa_pairs": [
+            {
+                "question": "What caused the CI/CD Jenkins pipeline to fail?",
+                "answer": "The pipeline failed at the build stage for commit 8a9b2c due to an error while pulling the base node:18-alpine image from Docker Hub."
+            },
+            {
+                "question": "Why did the Docker image build process encounter an issue?",
+                "answer": "The build process encountered a network timeout while pulling the base node:18-alpine image from Docker Hub."
+            },
+            {
+                "question": "What was the specific error that caused the pipeline to fail?",
+                "answer": "The error occurred during the pull operation of the base node:18-alpine image, resulting in a network timeout and failure of the CI/CD Jenkins pipeline."
+            }
+        ]
+    },
+    {
+        "line_id": 3,
+        "text_context": "Prometheus alerting system fired a critical alert regarding high CPU utilization. The database server db-prod-02 has been running at 99 percent CPU usage for the last 15 minutes due to a poorly optimized SQL query locking the main transactions table.",
+        "embedding": null,
+        "qa_pairs": [
+            {
+                "question": "What triggered the critical alert in Prometheus?",
+                "answer": "A high CPU utilization alert was fired regarding the database server db-prod-02."
+            },
+            {
+                "question": "Why is the CPU usage of db-prod-02 so high?",
+                "answer": "The main reason is a poorly optimized SQL query that's locking the main transactions table, causing 99 percent CPU usage for the last 15 minutes."
+            },
+            {
+                "question": "What is the current status of db-prod-02?",
+                "answer": "The database server db-prod-02 has been running at 99 percent CPU usage for the last 15 minutes due to a critical alert fired by Prometheus."
+            }
+        ]
+    },
+    {
+        "line_id": 4,
+        "text_context": "Nginx reverse proxy is returning 502 Bad Gateway errors for all traffic routed to the microservice-auth backend. The upstream server is refusing connections on port 8080 because the Node.js application process terminated unexpectedly with a segmentation fault.",
+        "embedding": null,
+        "qa_pairs": [
+            {
+                "question": "What could be causing Nginx reverse proxy to return 502 Bad Gateway errors for all traffic routed to the microservice-auth backend?",
+                "answer": "The upstream server is refusing connections on port 8080 because the Node.js application process terminated unexpectedly with a segmentation fault."
+            },
+            {
+                "question": "Why is the upstream server refusing connections on port 8080?",
+                "answer": "Because the Node.js application process terminated unexpectedly with a segmentation fault."
+            },
+            {
+                "question": "What is causing the Node.js application process to terminate unexpectedly with a segmentation fault?",
+                "answer": "The exact cause of the segmentation fault is not specified, but it's likely related to an issue in the Node.js application code or configuration."
+            }
+        ]
+    },
+    {
+        "line_id": 1,
+        "text_context": "The Kubernetes pod frontend-webapp-deploy-5c99b-xyz has crashed repeatedly with an OutOfMemoryKilled error. The assigned limit of 512Mi was exceeded during the load testing phase today. Please increase the memory requests and limits in the deployment yaml.",
+        "embedding": null,
+        "qa_pairs": [
+            {
+                "question": "What is the reason for the Kubernetes pod frontend-webapp-deploy-5c99b-xyz crashing repeatedly?",
+                "answer": "The pod has crashed repeatedly due to an OutOfMemoryKilled error."
+            },
+            {
+                "question": "Why was the assigned memory limit exceeded during load testing?",
+                "answer": "The assigned memory limit of 512Mi was exceeded during the load testing phase today."
+            },
+            {
+                "question": "What is the recommended solution to resolve this issue?",
+                "answer": "Increase the memory requests and limits in the deployment yaml."
+            }
+        ]
+    },
+    {
+        "line_id": 2,
+        "text_context": "CI/CD Jenkins pipeline failed at the build stage for commit 8a9b2c. The Docker image build process encountered an error while pulling the base node:18-alpine image due to network timeout reaching the Docker Hub registry.",
+        "embedding": null,
+        "qa_pairs": [
+            {
+                "question": "What is the reason for a CI/CD Jenkins pipeline failure at the build stage?",
+                "answer": "The pipeline failed due to an error in building the Docker image, specifically while pulling the base node:18-alpine image from Docker Hub."
+            },
+            {
+                "question": "Why did the Docker image build process fail during commit 8a9b2c?",
+                "answer": "The failure was caused by a network timeout when trying to pull the base node:18-alpine image from Docker Hub registry."
+            },
+            {
+                "question": "What is the root cause of the Jenkins pipeline error at the build stage?",
+                "answer": "The root cause is an error in building the Docker image, which resulted in a network timeout while pulling the base node:18-alpine image from Docker Hub."
+            }
+        ]
+    },
+    {
+        "line_id": 4,
+        "text_context": "Nginx reverse proxy is returning 502 Bad Gateway errors for all traffic routed to the microservice-auth backend. The upstream server is refusing connections on port 8080 because the Node.js application process terminated unexpectedly with a segmentation fault.",
+        "embedding": null,
+        "qa_pairs": [
+            {
+                "question": "What could be causing Nginx reverse proxy to return 502 Bad Gateway errors for all traffic routed to the microservice-auth backend?",
+                "answer": "The upstream server is refusing connections on port 8080 because the Node.js application process terminated unexpectedly with a segmentation fault."
+            },
+            {
+                "question": "Why is the upstream server refusing connections on port 8080 in this scenario?",
+                "answer": "Because the Node.js application process terminated unexpectedly with a segmentation fault."
+            },
+            {
+                "question": "What could be causing the Node.js application process to terminate unexpectedly with a segmentation fault?",
+                "answer": "This information is not provided, but it may be related to the Nginx reverse proxy returning 502 Bad Gateway errors for all traffic routed to the microservice-auth backend."
+            }
+        ]
+    }
+]

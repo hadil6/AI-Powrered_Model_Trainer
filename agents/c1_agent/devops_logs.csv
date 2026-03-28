@@ -1,0 +1,5 @@
+﻿"text_content"
+"The Kubernetes pod frontend-webapp-deploy-5c99b-xyz has crashed repeatedly with an OutOfMemoryKilled error. The assigned limit of 512Mi was exceeded during the load testing phase today. Please increase the memory requests and limits in the deployment yaml."
+"CI/CD Jenkins pipeline failed at the build stage for commit 8a9b2c. The Docker image build process encountered an error while pulling the base node:18-alpine image due to network timeout reaching the Docker Hub registry."
+"Prometheus alerting system fired a critical alert regarding high CPU utilization. The database server db-prod-02 has been running at 99 percent CPU usage for the last 15 minutes due to a poorly optimized SQL query locking the main transactions table."
+"Nginx reverse proxy is returning 502 Bad Gateway errors for all traffic routed to the microservice-auth backend. The upstream server is refusing connections on port 8080 because the Node.js application process terminated unexpectedly with a segmentation fault."

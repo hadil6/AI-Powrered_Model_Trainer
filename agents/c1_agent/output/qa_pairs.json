@@ -1,0 +1,724 @@
+[
+    {
+        "chunk_id": 3,
+        "metadata": {
+            "context": "ABSTRACT",
+            "page": 5
+        },
+        "chunk_content": "Application development in a fast-paced world of technology relies heavily on people, processes, and technology to deliver reliable software quickly. Initially heavily dependent upon the waterfall model, a top- down approach encompassing gathering requirements, design, implementation, verification, and maintenance simplified the development lifecycle but had some areas for improvement, including a lack of visibility of the project and difficulty catering to changing requirements, among others. As an improvement, the agile methodology split the waterfall model into different sprints, performed multiple iterations, released phases of an application with critical features, and introduced advanced features with new releases to achieve desired outcomes. DevOps, however, gained popularity as IT operations and software development teams grappled with the time it took to deliver an application using traditional models. DevOps metamorphosed agile application development by enabling a single unit to perform continuous development, integration, testing, deployment, and monitoring. This paper will explore the history of software development models and the coming to existence of DevOps. It would also dive into the different processes associated with each phase of the DevOps lifecycle and explore DevSecOps on a high level. The whitepaper is intended for readers looking to gain insight into application development processes and fully appreciate how DevOps changed the world. 2023 Dell Technologies Proven Professional Knowledge Sharing 4",
+        "qa_pairs": [
+            {
+                "question": "What is the primary focus of application development in today's technology world?",
+                "answer": "Application development relies heavily on people, processes, and technology to deliver reliable software quickly."
+            },
+            {
+                "question": "What was the initial approach used for developing software?",
+                "answer": "Initially, the waterfall model, a top-down approach encompassing gathering requirements, design, implementation, verification, and maintenance, was used."
+            },
+            {
+                "question": "What were some limitations of the traditional waterfall model?",
+                "answer": "The waterfall model had areas for improvement, including a lack of visibility of the project and difficulty catering to changing requirements, among others."
+            },
+            {
+                "question": "How did agile methodology improve upon the traditional waterfall approach?",
+                "answer": "Agile methodology split the waterfall model into different sprints, performed multiple iterations, released phases of an application with critical features, and introduced advanced features with new releases to achieve desired outcomes."
+            },
+            {
+                "question": "What was the driving force behind the popularity of DevOps?",
+                "answer": "DevOps gained popularity as IT operations and software development teams grappled with the time it took to deliver an application using traditional models."
+            },
+            {
+                "question": "How did DevOps transform agile application development?",
+                "answer": "DevOps metamorphosed agile application development by enabling a single unit to perform continuous development, integration, testing, deployment, and monitoring."
+            },
+            {
+                "question": "What is the primary purpose of this paper?",
+                "answer": "This paper will explore the history of software development models and the coming to existence of DevOps, diving into different processes associated with each phase of the DevOps lifecycle and exploring DevSecOps on a high level."
+            },
+            {
+                "question": "Who is the intended audience for this whitepaper?",
+                "answer": "The whitepaper is intended for readers looking to gain insight into application development processes and fully appreciate how DevOps changed the world."
+            },
+            {
+                "question": "What year was this knowledge sharing event held?",
+                "answer": "This Dell Technologies Proven Professional Knowledge Sharing event took place in 2023."
+            }
+        ]
+    },
+    {
+        "chunk_id": 4,
+        "metadata": {
+            "context": "WHAT IS DEVOPS",
+            "page": 6
+        },
+        "chunk_content": "Software development in the age of the Internet has transformed the world across all industry segments, from IT to banking, marketing, and entertainment. Companies drive their annual and long-term targets with sales statistics and continued interaction with their customer base via software, applications, and devices. In addition to using customer input to drive strategy, they leverage tools to increase operational efficiencies to drive their logistics and supply chain. Businesses realized, albeit quickly, that they needed to build and update their software just as soon as they delivered products via industrial automation to become a market leader in their respective segments. DevOps, essentially an abbreviation of two words- development and operations, is a methodology to manage and monitor the complete lifecycle of application development and deployment by enabling a single team. DevOps involves continuous integration, deployment, monitoring, communication, and collaboration to automate and accelerate processes. Software developers and operations personnel collaborate to eliminate silos in the software development lifecycle to work on and release new features, updates, and fixes in synchronization with business objectives. The end goal of DevOps is to deliver software of superior quality and reliability in the shortest period. Learn more at www.Dell.com/Certification 5",
+        "qa_pairs": [
+            {
+                "question": "What is the purpose of DevOps?",
+                "answer": "To manage and monitor the complete lifecycle of application development and deployment by enabling a single team."
+            },
+            {
+                "question": "Why did businesses need to build and update their software quickly?",
+                "answer": "Because they needed to become market leaders in their respective segments via industrial automation."
+            },
+            {
+                "question": "What are the key components of DevOps?",
+                "answer": "Continuous integration, deployment, monitoring, communication, and collaboration to automate and accelerate processes."
+            },
+            {
+                "question": "What is the goal of DevOps?",
+                "answer": "To deliver software of superior quality and reliability in the shortest period."
+            },
+            {
+                "question": "What is the end result of implementing DevOps?",
+                "answer": "Delivering software of superior quality and reliability in the shortest period."
+            }
+        ]
+    },
+    {
+        "chunk_id": 5,
+        "metadata": {
+            "context": "HISTORY OF DEVOPS",
+            "page": 8
+        },
+        "chunk_content": "To understand why DevOps came into existence, let us look at the success story of Netflix. This media platform functions and rolls out new movies daily, requiring constant updates. As a modern customer, it is hard to imagine a world where Netflix only deploys once a month or every few months. This was the unfortunate reality for developers back in the day. So, what exactly is the waterfall model? It was one of the earliest known methodologies used in the field of software development, which usually includes a 7-step process, i.e., Requirement, Design, Implementation, Verification, and Maintenance. So, let\u2019s relate this to the Netflix example, where the software would have first been developed and thoroughly tested for months before its market release. The Quality Assurance (QA) team would have had to take guesses to test every possible scenario and return defects. In contrast, developers would have had to hustle on bug-fixing and sending them faster to QA so that they could run them through tests. Due to the number of people involved and the complexity, teams often had to ask the management to postpone the software's release date.  1 1 Water-Fall Model Design [Refer 1] 2023 Dell Technologies Proven Professional Knowledge Sharing 6 The stakeholders who are involved would present an entirely different approach. It would often push the team to the edge, leaving them no choice but to roll back everything or release a pre-mature version of the software, followed by support releases for restarts, hotfixes, etc., to reduce the impact of the damage. However, this is only a temporary solution because the team can stabilize the software only until the next release. This ended up being a cyclic process of releasing inefficient software. Following the failures and complexities set by the waterfall model, a newer methodology was introduced called the Agile approach, an iterative approach to project management and development that helps teams develop software at a faster, more efficient way, with lesser rollbacks. This methodology delivers work in small but regular increments. The different phases are analyzed continuously, hence the developers have a natural mechanism to change their approach quickly. However, the agile methodology was not the best in the market and came with its own shortcomings. Since the project was divided into multiple phases, it led to resource planning constraints and documentation fallacies, which resulted in fragmented output without a finite end, making it difficult to measure. A newer methodology called DevOps was formally termed and created in 2009 by Patrick Debois. Debois is now regarded as one of the pioneering figures of DevOps and has gained significance over the years as one of its gurus, with more and more organizations integrating DevOps into their operating systems. The evolution of DevOps occurred because of the combination of the words, \u2018development\u2019 and \u2018operations,\u2019 which provides a fundamental point for comprehending what exactly people mean when they refer to \u201cDevOps.\u201d The DevOps methodology is not a technology, process, or an established definitive. DevOps is often referred to as a cultural viewpoint - the true meaning of DevOps has widened to become an umbrella term referring to the culture, processes, and mindset used for optimizing and shortening the life cycle of software development with the help of fast feedback loops for offering features, updates, and fixes at a frequent pace. Learn more at www.Dell.com/Certification 7",
+        "qa_pairs": [
+            {
+                "question": "What is the main reason DevOps came into existence?",
+                "answer": "To address the inefficiencies of traditional software development methodologies like the waterfall model."
+            },
+            {
+                "question": "Who is a pioneer in the field of DevOps?",
+                "answer": "Patrick Debois, who formally coined the term 'DevOps' in 2009."
+            },
+            {
+                "question": "What was the primary issue with the waterfall model?",
+                "answer": "The lengthy and inefficient process that led to software releases being delayed or rolled back."
+            },
+            {
+                "question": "How often did Netflix deploy new movies before the rise of DevOps?",
+                "answer": "Once a month or every few months, which was an unacceptable pace for modern customers."
+            },
+            {
+                "question": "What is the waterfall model in software development?",
+                "answer": "A 7-step process that includes Requirement, Design, Implementation, Verification, and Maintenance."
+            },
+            {
+                "question": "Why did teams have to ask management to postpone software release dates?",
+                "answer": "Due to the complexity of testing and bug-fixing, which required a significant amount of time."
+            },
+            {
+                "question": "What was the outcome of releasing inefficient software under the waterfall model?",
+                "answer": "A cyclic process of releasing software that needed support releases for restarts and hotfixes."
+            },
+            {
+                "question": "What is the Agile approach in project management and development?",
+                "answer": "An iterative approach that delivers work in small but regular increments, allowing developers to quickly adapt to changes."
+            },
+            {
+                "question": "What were the shortcomings of the Agile methodology?",
+                "answer": "Resource planning constraints, documentation fallacies, and fragmented output without a finite end."
+            },
+            {
+                "question": "What is the fundamental point of understanding what people mean when they refer to 'DevOps'?",
+                "answer": "The combination of the words, 'development' and 'operations'."
+            },
+            {
+                "question": "What is the main goal of DevOps methodology?",
+                "answer": "To optimize and shorten the life cycle of software development with fast feedback loops for offering features, updates, and fixes at a frequent pace."
+            },
+            {
+                "question": "Who has gained significance as one of the gurus of DevOps over the years?",
+                "answer": "Patrick Debois, who is now regarded as one of the pioneering figures of DevOps."
+            },
+            {
+                "question": "What is the evolution of DevOps attributed to?",
+                "answer": "The combination of the words, 'development' and 'operations', which provides a fundamental point for comprehending what people mean when they refer to 'DevOps'."
+            },
+            {
+                "question": "What is the significance of integrating DevOps into an organization's operating system?",
+                "answer": "It allows organizations to optimize their software development processes and improve efficiency."
+            },
+            {
+                "question": "What is the main reason for the cyclic process of releasing inefficient software under the waterfall model?",
+                "answer": "The lengthy and inefficient process that led to software releases being delayed or rolled back."
+            },
+            {
+                "question": "How does the Agile approach differ from the waterfall model?",
+                "answer": "It delivers work in small but regular increments, allowing developers to quickly adapt to changes, whereas the waterfall model is a linear process with no room for adaptation."
+            },
+            {
+                "question": "What are some of the key characteristics of DevOps methodology?",
+                "answer": "It encompasses processes, mindset, and culture for optimizing software development, providing fast feedback loops for offering features, updates, and fixes at a frequent pace."
+            },
+            {
+                "question": "What is the main goal of optimizing software development with DevOps methodology?",
+                "answer": "To offer features, updates, and fixes at a frequent pace."
+            },
+            {
+                "question": "Why did the Agile approach lead to resource planning constraints and documentation fallacies?",
+                "answer": "Because it divided projects into multiple phases, leading to fragmented output without a finite end."
+            },
+            {
+                "question": "What is the main difference between the waterfall model and DevOps methodology?",
+                "answer": "The waterfall model is a linear process with no room for adaptation, whereas DevOps provides fast feedback loops for offering features, updates, and fixes at a frequent pace."
+            },
+            {
+                "question": "When was the Agile approach introduced as an alternative to the waterfall model?",
+                "answer": "It was not explicitly stated in the text, but it is implied that the Agile approach emerged after the failures and complexities set by the waterfall model."
+            }
+        ]
+    },
+    {
+        "chunk_id": 6,
+        "metadata": {
+            "context": "TIMELINE OF DEVOPS",
+            "page": 9
+        },
+        "chunk_content": "2008-2009 \u2022 Understands the drawbacks on the Waterfall Model. \u2022 Identifies that Development and Operations required large amount of time in comparison to rest \u2022 The idealogy becomes popular amongst starups, Gartner predicts good future. \u2022 DevOps incorporated into SAFe SAFe is rapidly gaining traction in the enterprise arena, where DevOps is adopted and scaled across \u2022 Meeting with Shaper, understanding Agile Infrastructure \u2022 Working on bridging gap between Dev and Ops, terminolgy used first time. 2007 2010-2015 2018 \u2022 Enterprises embed more IT functions in their teams next to \u2018Dev\u2019 and \u2018Ops\u2019 \u201corganizations are embedding security (DevSecOps), privacy, policy, data (DataOps) and controls into their DevOps culture and processes.\u201d \u2022DevOps is the new norm for high-performing companies \u201cClearly, what was state of- the-art three years ago is just not good enough for today\u2019s business environment.\u201d \u2022 State of DevOps report defines 5- stage approach From level 0 to 5, a descriptive, pragmatic approach is introduced to guide teams and mature DevOps initiatives, a report sponsored by Deloitte 2016 2019- present 2023 Dell Technologies Proven Professional Knowledge Sharing 8",
+        "qa_pairs": [
+            {
+                "question": "What were the drawbacks of the Waterfall Model?",
+                "answer": "The Waterfall Model was found to have significant drawbacks, including requiring a large amount of time for Development and Operations compared to other aspects."
+            },
+            {
+                "question": "Why did DevOps become popular among startups in 2008-2009?",
+                "answer": "DevOps became popular among startups in 2008-2009 because it understood the limitations of the Waterfall Model, identifying a need for improvement in Development and Operations processes."
+            },
+            {
+                "question": "What is SAFe, and how did DevOps relate to it?",
+                "answer": "SAFe (Scaled Agile Framework) is an approach that rapidly gained traction in the enterprise arena, where DevOps was adopted and scaled across teams, bridging the gap between Development and Operations."
+            },
+            {
+                "question": "When were the first instances of using 'DevSecOps' and 'DataOps' terms?",
+                "answer": "The terms 'DevSecOps' (embedding security) and 'DataOps' (embedding data) were used for the first time in the context of DevOps culture and processes, as enterprises began to embed more IT functions within their teams."
+            },
+            {
+                "question": "What is the 5-stage approach to guide teams and mature DevOps initiatives?",
+                "answer": "The State of DevOps report introduced a descriptive, pragmatic 5-stage approach (From level 0 to 5) to guide teams in maturing their DevOps initiatives, providing a framework for improvement."
+            },
+            {
+                "question": "What is the current state of DevOps knowledge sharing as of 2023?",
+                "answer": "As of 2023, Dell Technologies offers Proven Professional Knowledge Sharing, indicating that DevOps knowledge sharing has become an established practice in the industry."
+            }
+        ]
+    },
+    {
+        "chunk_id": 7,
+        "metadata": {
+            "context": "LIFECYCLE OF DEVOPS",
+            "page": 11
+        },
+        "chunk_content": "Now that we understand the history of software development and why we needed a more efficient development methodology, let us know the DevOps Lifecycle. Plan: In DevOps, planning plays a vital function; all the requirements of the project, which include the challenges like time taken for every stage, price, and many other parameters, are discussed, and this can help everyone working on the project teams get an idea of the project.  TEST MONITOR  PLAN RELEASE DEPLOY CODE BUILD OPERATE Code: In this stage, the code is written in line with the client's requirements. The code is split into smaller fragments called Units, which help get a clear picture of the code. For example, on a medical billing system, the login code can be considered as one unit, and billing categories can be regarded as another unit. Tools- JIRA, Git Build: The units (small codes) are built at this stage. Tools- Gradel, Maven Test: The team performs tests across all the units to ensure no bugs. If found, it will be returned. Tools- Pytest, Selenium Integrate: In this stage, all the units of the codes are integrated, which helps build a connection between the development team and operation team to put into effect Continuous Integration and Continuous Deployment (CICD). Tool- Jenkins Learn more at www.Dell.com/Certification 9 Deploy: The code would be deployed on the client\u2019s environment. Tools- AWS, Docker Operate: Any operations on the code are performed in this phase. Tool- Kubernetes Monitor: As the application is mounted on the client\u2019s environment, the application behavior and the client environment are monitored across different operations making sure of the best application performance. Tool- Maven TOOLS USED IN THE DEVOPS LIFECYCLE: A BRIEF REVIEW Git is an open-source distributed version management software designed to handle many small to substantial projects with pace and performance. Git has the functionality, overall performance, protection, and versatility that most teams and coders need. Gradle is an automation tool known for its flexibility in building software and automating the creation of applications. The building process includes compiling, linking, and packaging the code. Selenium gives a single interface that allows one to write test scripts in programming languages like Ruby, Java, NodeJS, PHP, Perl, Python, and C#, among others to test them. Jenkins is a tool that helps the user continuously integrate and continuously deliver projects on any platform. It is an open-source application of DevOps. Containerization is a type of virtualization in which all the components of an application are bundled into a single container image and can be run in isolated user space on the same shared operating system. Containers are lightweight, portable, and highly conducive to automation. 2 \u2022 Docker is a platform that packages an application and all its dependencies together in containers. Containerization ensures that the application works in any environment. Containers can have a multitude of applications installed and pushed to the QA team, after which the QA team runs the container to replicate the developer's environment. 2 Refer to no. 2 in references 2023 Dell Technologies Proven Professional Knowledge Sharing 10 \u2022 Kubernetes is an open-source system that handles scheduling containers onto a compute cluster and manages the workloads to ensure they run as the user intends. It works brilliantly with all the cloud providers to become a multi-container management solution. Maven is an open-source build tool developed to build, publish, and deploy several projects en masse for better project management. The tool helps developers to develop and document the entire lifecycle framework. 3",
+        "qa_pairs": [
+            {
+                "question": "What is the DevOps Lifecycle?",
+                "answer": "The DevOps Lifecycle refers to a series of stages that involve planning, building, testing, integrating, deploying, operating, and monitoring software development projects."
+            },
+            {
+                "question": "Why is planning important in DevOps?",
+                "answer": "Planning plays a vital function in DevOps as it helps everyone working on the project teams get an idea of the project, including its challenges like time taken for every stage, price, and many other parameters."
+            },
+            {
+                "question": "What happens during the Plan stage in DevOps?",
+                "answer": "During the Plan stage, all the requirements of the project are discussed, which include the challenges like time taken for every stage, price, and many other parameters."
+            },
+            {
+                "question": "What is the purpose of the Code stage in DevOps?",
+                "answer": "The purpose of the Code stage is to write code that meets the client's requirements, split into smaller fragments called Units."
+            },
+            {
+                "question": "How are codes organized during the Code stage?",
+                "answer": "Codes are organized into smaller fragments called Units, which help get a clear picture of the code."
+            },
+            {
+                "question": "What is an example of a unit in the Code stage?",
+                "answer": "An example of a unit could be the login code on a medical billing system and billing categories regarded as another unit."
+            },
+            {
+                "question": "What tools are used during the Build stage in DevOps?",
+                "answer": "Tools such as Gradel, Maven are used during the Build stage to build the units (small codes)."
+            },
+            {
+                "question": "What is the purpose of the Test stage in DevOps?",
+                "answer": "The purpose of the Test stage is to perform tests across all the units to ensure no bugs."
+            },
+            {
+                "question": "What tools are used during the Test stage in DevOps?",
+                "answer": "Tools such as Pytest, Selenium are used during the Test stage to test the codes."
+            },
+            {
+                "question": "What happens during the Integrate stage in DevOps?",
+                "answer": "During the Integrate stage, all the units of the codes are integrated to build a connection between the development team and operation team."
+            },
+            {
+                "question": "What tool is used during the Integrate stage in DevOps?",
+                "answer": "Tool such as Jenkins is used during the Integrate stage for Continuous Integration and Continuous Deployment (CICD)."
+            },
+            {
+                "question": "What happens during the Deploy stage in DevOps?",
+                "answer": "During the Deploy stage, the code would be deployed on the client's environment."
+            },
+            {
+                "question": "What tools are used during the Deploy stage in DevOps?",
+                "answer": "Tools such as AWS, Docker are used during the Deploy stage to deploy the code."
+            },
+            {
+                "question": "What happens during the Operate stage in DevOps?",
+                "answer": "During the Operate stage, any operations on the code are performed."
+            },
+            {
+                "question": "What tool is used during the Operate stage in DevOps?",
+                "answer": "Tool such as Kubernetes is used during the Operate stage to perform operations on the code."
+            },
+            {
+                "question": "What happens during the Monitor stage in DevOps?",
+                "answer": "During the Monitor stage, the application behavior and the client environment are monitored across different operations making sure of the best application performance."
+            },
+            {
+                "question": "What tool is used during the Monitor stage in DevOps?",
+                "answer": "Tool such as Maven is used during the Monitor stage to monitor the application performance."
+            },
+            {
+                "question": "What is Git and its functionality?",
+                "answer": "Git is an open-source distributed version management software designed to handle many small to substantial projects with pace and performance, having the functionality, overall performance, protection, and versatility that most teams and coders need."
+            },
+            {
+                "question": "What is Gradle and its functionality?",
+                "answer": "Gradle is an automation tool known for its flexibility in building software and automating the creation of applications, including compiling, linking, and packaging the code."
+            },
+            {
+                "question": "What is Selenium and its functionality?",
+                "answer": "Selenium gives a single interface that allows one to write test scripts in programming languages like Ruby, Java, NodeJS, PHP, Perl, Python, and C#, among others to test them."
+            },
+            {
+                "question": "What is Jenkins and its functionality?",
+                "answer": "Jenkins is a tool that helps the user continuously integrate and continuously deliver projects on any platform, being an open-source application of DevOps."
+            },
+            {
+                "question": "What is containerization and its benefits?",
+                "answer": "Containerization is a type of virtualization in which all the components of an application are bundled into a single container image and can be run in isolated user space on the same shared operating system, being lightweight, portable, and highly conducive to automation."
+            },
+            {
+                "question": "What is Docker and its functionality?",
+                "answer": "Docker is a platform that packages an application and all its dependencies together in containers, ensuring that the application works in any environment."
+            },
+            {
+                "question": "What is Kubernetes and its functionality?",
+                "answer": "Kubernetes is an open-source system that handles scheduling containers onto a compute cluster and manages the workloads to ensure they run as the user intends, working brilliantly with all the cloud providers to become a multi-container management solution."
+            },
+            {
+                "question": "What is Maven and its functionality?",
+                "answer": "Maven is an open-source build tool developed to build, publish, and deploy several projects en masse for better project management, helping developers to develop and document the entire lifecycle framework."
+            },
+            {
+                "question": "When was the information about Dell Technologies Proven Professional Knowledge Sharing published?",
+                "answer": "The information about Dell Technologies Proven Professional Knowledge Sharing was published in 2023."
+            }
+        ]
+    },
+    {
+        "chunk_id": 8,
+        "metadata": {
+            "context": "BENEFITS OF DEVOPS",
+            "page": 12
+        },
+        "chunk_content": "SPEED By leveraging DevOps, organizations can move their development lifecycle by innovating quickly, adjusting to shifting market needs, and increasing effectiveness, generating significant business results. SWIFT DELIVERY Speeding up releases would ensure that products can be delivered to the end-users quicker to gain a competitive edge over other players. 3 Refer to no. 7 in references Learn more at www.Dell.com/Certification 11 RELIABILITY As continuous integration and continuous development are two pillars of DevOps, deployment of application updates and changes in infrastructure can be enforced reliably and efficiently while providing end-users with a consistent experience. Monitoring practices offer real-time insight into performance. IMPROVED COLLABORATION The development and operations teams work together at every step, promoting shared responsibility and accountability and combining all workflows. This would ensure that inefficiencies that arise are reduced considerably while saving time. SECURITY Bringing forth automation and integration of security testing solutions, such as organization-wide compliance policies and configuration management techniques, can help track compliance violations at any scale. SCALABILITY Automation and consistency can help mitigate complex issues with reduced risk spanning across development, production, and testing phases repetitively and efficiently.",
+        "qa_pairs": [
+            {
+                "question": "What are the primary benefits of DevOps?",
+                "answer": "By leveraging DevOps, organizations can move their development lifecycle by innovating quickly, adjusting to shifting market needs, and increasing effectiveness, generating significant business results."
+            },
+            {
+                "question": "How does DevOps enable swift delivery?",
+                "answer": "Speeding up releases would ensure that products can be delivered to the end-users quicker to gain a competitive edge over other players."
+            },
+            {
+                "question": "What is the significance of continuous integration and development in DevOps?",
+                "answer": "Deployment of application updates and changes in infrastructure can be enforced reliably and efficiently while providing end-users with a consistent experience."
+            },
+            {
+                "question": "How does DevOps promote improved collaboration?",
+                "answer": "The development and operations teams work together at every step, promoting shared responsibility and accountability and combining all workflows."
+            },
+            {
+                "question": "What role does automation play in ensuring scalability through DevOps?",
+                "answer": "Automation and consistency can help mitigate complex issues with reduced risk spanning across development, production, and testing phases repetitively and efficiently."
+            },
+            {
+                "question": "How does DevOps enhance reliability?",
+                "answer": "As continuous integration and continuous development are two pillars of DevOps, deployment of application updates and changes in infrastructure can be enforced reliably and efficiently while providing end-users with a consistent experience."
+            },
+            {
+                "question": "How does DevOps address security concerns?",
+                "answer": "Bringing forth automation and integration of security testing solutions, such as organization-wide compliance policies and configuration management techniques, can help track compliance violations at any scale."
+            },
+            {
+                "question": "What is the outcome of reduced inefficiencies in DevOps?",
+                "answer": "This would ensure that inefficiencies that arise are reduced considerably while saving time."
+            }
+        ]
+    },
+    {
+        "chunk_id": 9,
+        "metadata": {
+            "context": "INDUSTRY PRACTICES USING AZURE DEVOPS",
+            "page": 14
+        },
+        "chunk_content": "Cloud computing is gradually becoming the primary staple source for every business. It provides the required security and safeguards unnecessary expenses, overheads, etc. Designing and developing cloud applications is an excellent advantage to any organization. One such entrant is Microsoft, with its Azure platform. Microsoft Azure is a cloud platform that assists in this endeavor by constantly expanding its potential. Developers can scale according to the user's requirements. Azure is compatible with all major operating systems, programming languages, frameworks, and tools, making it an enticing platform to work with. 2023 Dell Technologies Proven Professional Knowledge Sharing 12 Some of the tools offered by Microsoft Azure that overlay the DevOps environment are as follows. 4 \u2022 Azure Ping: This is a development tool designed to bring effective productivity. This is a utility extension that runs as a local Windows Service. Azure Ping helps in keeping tabs on Azure Storage resources. \u2022 Cloud Explorer for VS: This tool helps in the identification of Microsoft Azure resources directly from Visual Studio IDE (Integrated Development Environment). \u2022 Azure Blob Studio: This tool helps in managing Azure blob storage by creating containers, retrieving URLs and managing blobs, which is beneficial to developers. \u2022 Azure Grid: The Azure Grid framework helps with more accessible code definition, grid establishment and allocation of data for each node. This translates to better control through a WPF client application. \u2022 Docker: Docker is one of the crucial tools for Microsoft Azure developers. It is presently the recommended option for creating, managing, and deploying application containers. Docker is a wholly supported tool with Microsoft Azure.  \u2022 Microsoft Azure Storage Connected Services: Microsoft Azure Storage Connected Service is a new tool from Microsoft that helps access design-time tools. The design-time tools can help configure Azure storage services and generate code for the consumption of services. 4 DevOps workflow model using Azure Learn more at www.Dell.com/Certification 13 DEVSECOPS Another feature within DevOps is to prioritize security while developing software. Despite efforts by companies, security breaches still occur. Since 2000, over 3.5 billion people have seen their personal data being compromised. Part of the problem is that as application code scales and its complexity increases, so does the surface area for security vulnerabilities. Organizations have been adopting a DevOps approach to automate the integration and deployment of processes across different teams, because of which traditional security tools often no longer suffice. Developers need to introduce security into each step of the DevOps workflow; hence the process is often referred to as DevSecOps. 5",
+        "qa_pairs": [
+            {
+                "question": "What is Azure DevOps?",
+                "answer": "Azure DevOps is a cloud platform that assists in designing and developing cloud applications, providing scalability according to user requirements."
+            },
+            {
+                "question": "Why do businesses rely on cloud computing?",
+                "answer": "Businesses rely on cloud computing because it provides required security and safeguards unnecessary expenses, overheads, etc., making it an excellent advantage for any organization."
+            },
+            {
+                "question": "What is the primary benefit of designing and developing cloud applications?",
+                "answer": "The primary benefit of designing and developing cloud applications is that it provides scalability according to user requirements, allowing developers to scale up or down as needed."
+            },
+            {
+                "question": "What is Microsoft Azure?",
+                "answer": "Microsoft Azure is a cloud platform that assists in designing and developing cloud applications, providing scalability according to user requirements and being compatible with all major operating systems, programming languages, frameworks, and tools."
+            },
+            {
+                "question": "What are some of the tools offered by Microsoft Azure for DevOps environment?",
+                "answer": "Some of the tools offered by Microsoft Azure that overlay the DevOps environment include Azure Ping, Cloud Explorer for VS, Azure Blob Studio, Azure Grid, Docker, and Microsoft Azure Storage Connected Services."
+            },
+            {
+                "question": "What is Azure Ping used for?",
+                "answer": "Azure Ping is a development tool designed to bring effective productivity, helping in keeping tabs on Azure Storage resources by running as a local Windows Service."
+            },
+            {
+                "question": "How does Cloud Explorer for VS help developers?",
+                "answer": "Cloud Explorer for VS helps developers identify Microsoft Azure resources directly from Visual Studio IDE (Integrated Development Environment), making it easier to manage and monitor cloud resources."
+            },
+            {
+                "question": "What is the purpose of Azure Blob Studio?",
+                "answer": "Azure Blob Studio is a tool that helps in managing Azure blob storage by creating containers, retrieving URLs, and managing blobs, which is beneficial for developers working with cloud-based applications."
+            },
+            {
+                "question": "How does Azure Grid help developers?",
+                "answer": "Azure Grid helps developers establish and allocate data for each node, providing better control through a WPF client application and making it easier to manage complex code definitions."
+            },
+            {
+                "question": "What is Docker's role in Microsoft Azure development?",
+                "answer": "Docker is one of the crucial tools for Microsoft Azure developers, allowing them to create, manage, and deploy application containers with ease and efficiency."
+            },
+            {
+                "question": "What is the purpose of Microsoft Azure Storage Connected Services?",
+                "answer": "Microsoft Azure Storage Connected Service is a tool that helps access design-time tools, configure Azure storage services, and generate code for consuming services, making it easier to integrate cloud-based applications."
+            },
+            {
+                "question": "Why is security important in DevOps workflow model using Azure?",
+                "answer": "Security is important in the DevOps workflow model using Azure because as application code scales and its complexity increases, so does the surface area for security vulnerabilities, making it essential to prioritize security while developing software."
+            },
+            {
+                "question": "What is the significance of adopting a DevOps approach?",
+                "answer": "Adopting a DevOps approach allows organizations to automate the integration and deployment of processes across different teams, making traditional security tools often no longer suffice."
+            },
+            {
+                "question": "Why do developers need to introduce security into each step of the DevOps workflow?",
+                "answer": "Developers need to introduce security into each step of the DevOps workflow because as application code scales and its complexity increases, so does the surface area for security vulnerabilities, making it essential to prioritize security throughout the development process."
+            },
+            {
+                "question": "What is DevSecOps?",
+                "answer": "DevSecOps is a process that introduces security into each step of the DevOps workflow, allowing developers to automate the integration and deployment of processes across different teams while prioritizing security."
+            },
+            {
+                "question": "When did data breaches start becoming a significant problem?",
+                "answer": "Data breaches started becoming a significant problem since 2000, with over 3.5 billion people having seen their personal data being compromised."
+            },
+            {
+                "question": "Why do traditional security tools often no longer suffice in DevOps workflow model using Azure?",
+                "answer": "Traditional security tools often no longer suffice in the DevOps workflow model using Azure because as application code scales and its complexity increases, so does the surface area for security vulnerabilities, making it essential to adopt a DevSecOps approach."
+            },
+            {
+                "question": "What is the purpose of prioritizing security while developing software?",
+                "answer": "The purpose of prioritizing security while developing software is to reduce the risk of data breaches and ensure that application code is secure from the outset, allowing developers to build trust with their users."
+            }
+        ]
+    },
+    {
+        "chunk_id": 10,
+        "metadata": {
+            "context": "WHAT IS DEVSECOPS?",
+            "page": 15
+        },
+        "chunk_content": "DevSecOps integrates security into continuous integration, continuous delivery, and continuous deployment. By involving DevOps values in software security, security verification becomes an integral part of the development process. Like DevOps, DevSecOps integrates IT tools and automates project management workflows. DevSecOps integrates operational security audits and testing into DevOps workflows so that the product has security built into each step rather than applied to a finished product.  5 DevSecOps workflow 2023 Dell Technologies Proven Professional Knowledge Sharing 14 Implementing DevSecOps involves- \u2022 Introducing security throughout the software development lifecycle to reduce the surface area of vulnerabilities. \u2022 Security best practices are included in the DevOps team, including Developers and Operation Teams. \u2022 Automated security checks are performed at each stage of the software delivery through various means, which span tools, processes, and security controls in the DevOps workflow. \u2022 Every stage with automated security checks by integrating security controls and tools into the DevOps lifecycle.",
+        "qa_pairs": [
+            {
+                "question": "What is DevSecOps?",
+                "answer": "DevSecOps integrates security into continuous integration, continuous delivery, and continuous deployment."
+            },
+            {
+                "question": "Why does DevSecOps involve security in the development process?",
+                "answer": "By involving DevOps values in software security, security verification becomes an integral part of the development process."
+            },
+            {
+                "question": "How is DevSecOps similar to DevOps?",
+                "answer": "Like DevOps, DevSecOps integrates IT tools and automates project management workflows."
+            },
+            {
+                "question": "What does integrating operational security audits and testing into DevOps workflows achieve?",
+                "answer": "The product has security built into each step rather than applied to a finished product."
+            },
+            {
+                "question": "Who should be included in implementing DevSecOps best practices?",
+                "answer": "Security best practices are included in the DevOps team, including Developers and Operation Teams."
+            },
+            {
+                "question": "What is performed at each stage of software delivery in DevSecOps?",
+                "answer": "Automated security checks are performed at each stage of the software delivery through various means."
+            },
+            {
+                "question": "How does DevSecOps integrate security controls and tools into the development lifecycle?",
+                "answer": "By integrating security controls and tools into the DevOps lifecycle, every stage has automated security checks."
+            },
+            {
+                "question": "What is the primary goal of implementing DevSecOps workflows in 2023?",
+                "answer": "Implementing DevSecOps involves introducing security throughout the software development lifecycle to reduce the surface area of vulnerabilities."
+            }
+        ]
+    },
+    {
+        "chunk_id": 11,
+        "metadata": {
+            "context": "PRESENT-DAY UTILIZATION PROS AND CONS",
+            "page": 15
+        },
+        "chunk_content": "Like every other field in the world of IT, DevOps has its share of pros and cons. Some of the known advantages and disadvantages of DevOps have been explored below.",
+        "qa_pairs": [
+            {
+                "question": "What is the topic being discussed?",
+                "answer": "The topic being discussed is the present-day utilization pros and cons of DevOps in the world of IT."
+            },
+            {
+                "question": "Why was this topic chosen for discussion?",
+                "answer": "This topic was chosen because it allows for an exploration of the advantages and disadvantages of DevOps, a field that has its share of pros and cons like every other field in IT."
+            },
+            {
+                "question": "What is the purpose of exploring the pros and cons of DevOps?",
+                "answer": "The purpose of exploring the pros and cons of DevOps is to provide insight into the advantages and disadvantages of this field, allowing for a better understanding of its utilization in today's world."
+            },
+            {
+                "question": "What is the scope of the discussion on DevOps utilization?",
+                "answer": "The scope of the discussion on DevOps utilization includes exploring both the advantages and disadvantages of using DevOps in the world of IT, providing a comprehensive overview of its present-day utilization."
+            }
+        ]
+    },
+    {
+        "chunk_id": 12,
+        "metadata": {
+            "context": "PRESENT-DAY UTILIZATION PROS AND CONS > ADVANTAGES OF DEVOPS",
+            "page": 16
+        },
+        "chunk_content": "\u2022 Faster product release and time to market: DevOps is often sold as cloud-based services associated with easy-use tools. This provides separate operations; hence a developer would have to focus on only one tool without understanding the entire toolchain. This improves better turnaround and collaboration. \u2022 Higher productivity and process efficiency: The process is simplified with the indulgence of limited focus areas for the developers and operations. Hence the existing process has better productivity and efficiency, thereby even reducing the production cycle. \u2022 Engaged and motivated staff results in better Customer experience management as the team has a fixed and focused task that is set in hand. This engagement also gives the team a clear product vision. \u2022 Finally, with a practical and motivated workforce working with high efficiency, we can expect increased deployment success rates, product quality, and flexibility in support releases. This also reduces the chances of product failures. \u2022 The cyclic approach works as a constant feedback system that helps the team always remain focused on self-improvement, making it a win-win scenario. Learn more at www.Dell.com/Certification 15",
+        "qa_pairs": [
+            {
+                "question": "What are some advantages of DevOps?",
+                "answer": "DevOps offers faster product release and time to market, higher productivity and process efficiency, engaged and motivated staff, increased deployment success rates, product quality, and flexibility in support releases."
+            },
+            {
+                "question": "How does DevOps simplify the development process?",
+                "answer": "DevOps simplifies the process by providing separate operations, allowing developers to focus on one tool without understanding the entire toolchain, which improves turnaround and collaboration."
+            },
+            {
+                "question": "What is the main benefit of using cloud-based services with DevOps?",
+                "answer": "The main benefit is easy-use tools that provide a simplified process, enabling developers to focus on specific areas and improving productivity and efficiency."
+            },
+            {
+                "question": "How does DevOps improve customer experience management?",
+                "answer": "DevOps improves customer experience management by engaging and motivating staff, giving them a clear product vision, and reducing the chances of product failures."
+            },
+            {
+                "question": "What is the expected outcome of using DevOps?",
+                "answer": "The expected outcomes include increased deployment success rates, product quality, flexibility in support releases, and reduced production cycle times."
+            },
+            {
+                "question": "How does DevOps promote self-improvement within a team?",
+                "answer": "DevOps promotes self-improvement by providing a cyclic approach that works as a constant feedback system, helping the team remain focused on continuous improvement."
+            },
+            {
+                "question": "What is the purpose of using a practical and motivated workforce with DevOps?",
+                "answer": "The purpose is to achieve high efficiency, increased deployment success rates, product quality, and flexibility in support releases, reducing the chances of product failures."
+            },
+            {
+                "question": "How does DevOps reduce production cycle times?",
+                "answer": "DevOps reduces production cycle times by simplifying the process, improving productivity and efficiency, and providing a clear product vision to engaged and motivated staff."
+            },
+            {
+                "question": "What is the expected outcome of having a fixed and focused task with DevOps?",
+                "answer": "The expected outcome is better customer experience management, as the team has a clear product vision and is engaged and motivated."
+            },
+            {
+                "question": "How does DevOps improve deployment success rates?",
+                "answer": "DevOps improves deployment success rates by providing a practical and motivated workforce with high efficiency, reducing the chances of product failures."
+            }
+        ]
+    },
+    {
+        "chunk_id": 13,
+        "metadata": {
+            "context": "PRESENT-DAY UTILIZATION PROS AND CONS > DRAWBACKS OF DEVOPS",
+            "page": 17
+        },
+        "chunk_content": "\u2022 Cloud Complexity and Compatibility: Since the production environment is in the cloud, the infrastructure test process is complex. One would require an in-depth understanding of integration and orchestration workflows. The DevOps methodology focuses mainly on speed over security. \u2022 Demands proper mindset across the company on knowing what is required and the limitations. Since speed is prioritized over security, one tends to lower business security by outsourcing DevOps operations. This is altogether another issue when dealing with continuous integration and continuous delivery. Organizations must aim at being fault-tolerant and alleviate human error. Automation of testing processes could be enforced and require a highly skilled engineering team to accomplish the goal. \u2022 Dealing with the legacy systems in the production environment, i.e., getting the right pool of expertise to implement DevOps, is challenging. In addition to the costs for new hardware and software, organizations must recruit specifically skilled engineers, developers, and operations personnel, increasing the complexity of implementing the model and potentially risking downtime. \u2022 Organizations must be ready to face the organizational and technical changes required during the transition. This includes transitioning to new DevOps tools and moving away from today's tools. 2023 Dell Technologies Proven Professional Knowledge Sharing 16",
+        "qa_pairs": [
+            {
+                "question": "What is a major challenge in implementing DevOps in cloud environments?",
+                "answer": "Cloud complexity and compatibility require an in-depth understanding of integration and orchestration workflows."
+            },
+            {
+                "question": "Why does the DevOps methodology prioritize speed over security?",
+                "answer": "The DevOps methodology focuses mainly on speed over security, which can lead to lowered business security when outsourcing operations."
+            },
+            {
+                "question": "What is a potential consequence of prioritizing speed in DevOps?",
+                "answer": "Lowered business security and increased risk of downtime."
+            },
+            {
+                "question": "What kind of mindset is required across the company for successful DevOps implementation?",
+                "answer": "A proper mindset that understands what is required and its limitations is necessary."
+            },
+            {
+                "question": "Why is it challenging to deal with legacy systems in production environments during DevOps implementation?",
+                "answer": "It requires getting the right pool of expertise to implement DevOps, which can be difficult and costly."
+            },
+            {
+                "question": "What are some potential costs associated with implementing DevOps?",
+                "answer": "New hardware and software costs, as well as recruiting specifically skilled engineers, developers, and operations personnel, increase complexity and potentially lead to downtime."
+            },
+            {
+                "question": "What kind of organizational changes are required during the transition to DevOps?",
+                "answer": "Organizations must be ready to face technical and organizational changes, including transitioning to new DevOps tools and moving away from current ones."
+            },
+            {
+                "question": "Why is automation of testing processes important in DevOps?",
+                "answer": "Automation of testing processes can alleviate human error and ensure fault-tolerant systems."
+            },
+            {
+                "question": "What skills are required to successfully implement DevOps?",
+                "answer": "A highly skilled engineering team with expertise in integration and orchestration workflows is necessary for automation of testing processes."
+            },
+            {
+                "question": "What is the purpose of aiming at being fault-tolerant during DevOps implementation?",
+                "answer": "To alleviate human error and ensure systems can withstand potential failures."
+            },
+            {
+                "question": "Why is it important to recruit specifically skilled engineers, developers, and operations personnel for DevOps implementation?",
+                "answer": "These professionals are necessary to overcome the challenges of implementing DevOps in legacy systems and cloud environments."
+            },
+            {
+                "question": "What is the timeline for the transition to new DevOps tools mentioned in the text?",
+                "answer": "The text does not specify a specific timeline, but mentions that organizations must be ready to face changes required during the transition."
+            },
+            {
+                "question": "What is the main focus of the DevOps methodology according to the text?",
+                "answer": "The main focus of the DevOps methodology is speed over security."
+            },
+            {
+                "question": "Why is it important for organizations to be ready to face changes during the transition to DevOps?",
+                "answer": "Organizations must be ready to face technical and organizational changes, including transitioning to new DevOps tools and moving away from current ones."
+            }
+        ]
+    },
+    {
+        "chunk_id": 14,
+        "metadata": {
+            "context": "FUTURE SCOPE OF DEVOPS",
+            "page": 18
+        },
+        "chunk_content": "The future scope of DevOps is heavily reliant on maximizing the outcomes while mitigating and staying vigilant of the disadvantages, which can be considered insights for improvement. DevOps, undoubtedly, has brought about a palpable culture shift worldwide. The world has undergone a digital transformation, and companies are pressured to innovate faster for their teams and customers and to stand apart from their competitors. Some of the applications of DevOps in various industry segments have been explored: IT Industry: Organizations like Amazon (through AWS), HP, Netflix, Adobe, and Atlassian, among others, have already adopted DevOps models in their operations. The IT Industry streamlines operations and enables developers to release features much faster without impacting their customers. Banking: The banking and finance sector often relies on DevOps for their IT infrastructure as it complies with regulations like the PCI DSS (Payment Card Industry Data Security Standard) and manages the confidential information of its end-users. In addition, they can use DevOps by getting streamlined feedback loops and frequent software releases of their banking applications, enhancing the user experience. Healthcare: As healthcare catalogs sensitive patient information and complies with several federal laws, DevOps toolchains can manage data through efficient data pipelines and large data applications. This is relevant to medical device testing reports, lab reports for patients, electronic health records, wearables, insurance claims, etc., and leverages them for audit purposes. Inventory management : DevOps is an enterprise-wide set of rules that can be enforced in a wide range of businesses, including sales and marketing, customer service, quality assurance, IT operations management, project management, quality assurance, and human resources to streamline all activities in a much-reduced time frame. Learn more at www.Dell.com/Certification 17",
+        "qa_pairs": [
+            {
+                "question": "What is the primary focus of the future scope of DevOps?",
+                "answer": "Maximizing outcomes while mitigating and staying vigilant of disadvantages"
+            },
+            {
+                "question": "How has DevOps impacted global culture?",
+                "answer": "It has brought about a palpable culture shift worldwide"
+            },
+            {
+                "question": "What is driving companies to innovate faster?",
+                "answer": "The pressure to stand apart from competitors and meet the needs of their teams and customers"
+            },
+            {
+                "question": "Which industries have already adopted DevOps models in their operations?",
+                "answer": "IT Industry, including organizations like Amazon (through AWS), HP, Netflix, Adobe, and Atlassian"
+            },
+            {
+                "question": "What is the primary benefit of adopting DevOps in the IT Industry?",
+                "answer": "Streamlining operations and enabling developers to release features much faster without impacting customers"
+            },
+            {
+                "question": "Why do banking and finance sectors rely on DevOps for their IT infrastructure?",
+                "answer": "To comply with regulations like PCI DSS (Payment Card Industry Data Security Standard) and manage confidential information"
+            },
+            {
+                "question": "What is the primary benefit of using DevOps in the healthcare sector?",
+                "answer": "Managing sensitive patient information through efficient data pipelines and large data applications"
+            },
+            {
+                "question": "What types of data can be managed using DevOps toolchains in the healthcare sector?",
+                "answer": "Medical device testing reports, lab reports for patients, electronic health records, wearables, insurance claims, etc."
+            },
+            {
+                "question": "How does DevOps impact various business activities?",
+                "answer": "It streamlines all activities across sales and marketing, customer service, quality assurance, IT operations management, project management, quality assurance, and human resources"
+            },
+            {
+                "question": "What is the purpose of enforcing DevOps enterprise-wide?",
+                "answer": "To streamline all activities in a much-reduced time frame"
+            }
+        ]
+    },
+    {
+        "chunk_id": 15,
+        "metadata": {
+            "context": "CONCLUSION",
+            "page": 19
+        },
+        "chunk_content": "In a world where developers are desperate to keep up with the need for faster, more frequent updates in an ever-changing industry, constant updates are not customer-facing alone. Businesses demand faster, better products to help them be more competitive in their respective industries. DevOps is one of the new approaches to software development that is gaining precedence in the industry. DevOps has significantly impacted building a concrete structure behind designing any cloud-based application and is widely used across all sectors. The recent advancements in this field have spread over a large area like a forest fire leading to vast research openings unseen before. The above article has covered all points and aspects one should know before choosing DevOps. The unwritten truth is that DevOps has a bright future. With more companies readily accepting this methodology as its standard and with constant evolution of new tools and technologies, DevOps is undoubtedly the go-to technology path. The authors of this article sincerely hope that the article and the topics discussed will answer all your questions and give you an end-to-end overview of DevOps. 2023 Dell Technologies Proven Professional Knowledge Sharing 18",
+        "qa_pairs": [
+            {
+                "question": "What is the main reason for constant updates in software development?",
+                "answer": "Developers are desperate to keep up with the need for faster, more frequent updates in an ever-changing industry."
+            },
+            {
+                "question": "Who demands better products from developers?",
+                "answer": "Businesses demand faster, better products to help them be more competitive in their respective industries."
+            },
+            {
+                "question": "What is one of the new approaches to software development gaining precedence in the industry?",
+                "answer": "DevOps is one of the new approaches to software development that is gaining precedence in the industry."
+            },
+            {
+                "question": "How has DevOps impacted cloud-based application design?",
+                "answer": "DevOps has significantly impacted building a concrete structure behind designing any cloud-based application."
+            },
+            {
+                "question": "How have recent advancements in DevOps spread?",
+                "answer": "The recent advancements in this field have spread over a large area like a forest fire."
+            },
+            {
+                "question": "What is the purpose of the article discussed?",
+                "answer": "The above article has covered all points and aspects one should know before choosing DevOps."
+            },
+            {
+                "question": "What is the future outlook for DevOps?",
+                "answer": "The unwritten truth is that DevOps has a bright future."
+            },
+            {
+                "question": "Why is DevOps considered the go-to technology path?",
+                "answer": "With more companies readily accepting this methodology as its standard and with constant evolution of new tools and technologies, DevOps is undoubtedly the go-to technology path."
+            },
+            {
+                "question": "What is the purpose of the authors in writing the article?",
+                "answer": "The authors of this article sincerely hope that the article and the topics discussed will answer all your questions and give you an end-to-end overview of DevOps."
+            }
+        ]
+    }
+]

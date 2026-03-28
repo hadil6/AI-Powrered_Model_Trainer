@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  c1_agent:
+    build: .
+    volumes:
+      - ../rapport.pdf:/app/data/rapport.pdf:ro
+      - ./output:/app/output
+    environment:
+      # If running Ollama on host machine (Win/Mac/Linux docker)
+      # The default gateway allows the container to talk to the host OS
+      - OLLAMA_URL=http://host.docker.internal:11434/api/generate
+      - MODEL_NAME=llama3
+      - PDF_PATH=/app/data/rapport.pdf
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

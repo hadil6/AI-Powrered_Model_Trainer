@@ -1,0 +1,104 @@
+Chunk 1:
+Metadata: {"context": "Document Start", "page": 1}
+Content length: 63 chars
+----------------------------------------
+Chunk 2:
+Metadata: {"context": "Aashikha Narasimhan", "page": 1}
+Content length: 57 chars
+----------------------------------------
+Chunk 3:
+Metadata: {"context": "Roshan Sham", "page": 1}
+Content length: 28 chars
+----------------------------------------
+Chunk 4:
+Metadata: {"context": "Harish Subramanian", "page": 1}
+Content length: 31 chars
+----------------------------------------
+Chunk 5:
+Metadata: {"context": "TO DEVOPS", "page": 3}
+Content length: 1092 chars
+----------------------------------------
+Chunk 6:
+Metadata: {"context": "Table of Contents", "page": 4}
+Content length: 1872 chars
+----------------------------------------
+Chunk 7:
+Metadata: {"context": "ABSTRACT", "page": 5}
+Content length: 1526 chars
+----------------------------------------
+Chunk 8:
+Metadata: {"context": "WHAT IS DEVOPS", "page": 6}
+Content length: 1412 chars
+----------------------------------------
+Chunk 9:
+Metadata: {"context": "HISTORY OF DEVOPS", "page": 8}
+Content length: 3521 chars
+----------------------------------------
+Chunk 10:
+Metadata: {"context": "TIMELINE OF DEVOPS", "page": 8}
+Content length: 148 chars
+----------------------------------------
+Chunk 11:
+Metadata: {"context": "2007", "page": 8}
+Content length: 132 chars
+----------------------------------------
+Chunk 12:
+Metadata: {"context": "2008-2009", "page": 8}
+Content length: 209 chars
+----------------------------------------
+Chunk 13:
+Metadata: {"context": "2010-2015", "page": 8}
+Content length: 165 chars
+----------------------------------------
+Chunk 14:
+Metadata: {"context": "2016", "page": 8}
+Content length: 194 chars
+----------------------------------------
+Chunk 15:
+Metadata: {"context": "2018", "page": 8}
+Content length: 214 chars
+----------------------------------------
+Chunk 16:
+Metadata: {"context": "2019- present", "page": 9}
+Content length: 42 chars
+----------------------------------------
+Chunk 17:
+Metadata: {"context": "LIFECYCLE OF DEVOPS", "page": 11}
+Content length: 3728 chars
+----------------------------------------
+Chunk 18:
+Metadata: {"context": "BENEFITS OF DEVOPS", "page": 12}
+Content length: 1433 chars
+----------------------------------------
+Chunk 19:
+Metadata: {"context": "INDUSTRY PRACTICES USING AZURE DEVOPS", "page": 14}
+Content length: 2826 chars
+----------------------------------------
+Chunk 20:
+Metadata: {"context": "WHAT IS DEVSECOPS?", "page": 15}
+Content length: 1106 chars
+----------------------------------------
+Chunk 21:
+Metadata: {"context": "PRESENT-DAY UTILIZATION PROS AND CONS", "page": 15}
+Content length: 164 chars
+----------------------------------------
+Chunk 22:
+Metadata: {"context": "ADVANTAGES OF DEVOPS", "page": 16}
+Content length: 1220 chars
+----------------------------------------
+Chunk 23:
+Metadata: {"context": "DRAWBACKS OF DEVOPS", "page": 17}
+Content length: 1402 chars
+----------------------------------------
+Chunk 24:
+Metadata: {"context": "FUTURE SCOPE OF DEVOPS", "page": 18}
+Content length: 1982 chars
+----------------------------------------
+Chunk 25:
+Metadata: {"context": "CONCLUSION", "page": 19}
+Content length: 1208 chars
+----------------------------------------
+Chunk 26:
+Metadata: {"context": "REFERENCES", "page": 19}
+Content length: 2250 chars
+----------------------------------------

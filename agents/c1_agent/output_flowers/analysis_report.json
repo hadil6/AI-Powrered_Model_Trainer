@@ -1,0 +1,22 @@
+{
+    "class_distribution": {
+        "daisy": 528,
+        "dandelion": 742
+    },
+    "small_images": [],
+    "duplicates": [
+        [
+            "C:\\Users\\ASUS\\pfe2026\\c1_agent\\Flowers_Classification.v6i.folder\\train\\daisy\\5673728_71b8cb57eb_jpg.rf.85e0d287122cc3714d570819caeb2150.jpg",
+            "C:\\Users\\ASUS\\pfe2026\\c1_agent\\Flowers_Classification.v6i.folder\\train\\daisy\\5673728_71b8cb57eb_jpg.rf.85e0d287122cc3714d570819caeb2150 - Copie.jpg"
+        ]
+    ],
+    "corrupted_images": [],
+    "total_images": 1270,
+    "imbalance_ratio": 1.4053030303030303,
+    "majority_class": "dandelion",
+    "majority_size": 742,
+    "duplicates_removed": 0,
+    "small_images_removed": 0,
+    "small_images_kept": 0,
+    "images_after_cleaning": 0
+}

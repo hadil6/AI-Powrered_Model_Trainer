@@ -1,0 +1,544 @@
+[
+    {
+        "chunk_id": 1,
+        "metadata": {
+            "context": "Document Start",
+            "page": 1
+        },
+        "qa_pairs": [
+            {
+                "question": "What is the author of this article?",
+                "answer": "Dell Inc."
+            },
+            {
+                "question": "When was this article written?",
+                "answer": "2023"
+            },
+            {
+                "question": "Who owns the copyright to this article?",
+                "answer": "Dell Inc. or its subsidiaries"
+            }
+        ]
+    },
+    {
+        "chunk_id": 2,
+        "metadata": {
+            "context": "Aashikha Narasimhan",
+            "page": 1
+        },
+        "qa_pairs": [
+            {
+                "question": "What is the student's academic title?",
+                "answer": "Master of Engineering Management"
+            },
+            {
+                "question": "Which university did the student attend?",
+                "answer": "Duke University"
+            },
+            {
+                "question": "What is the student's current level of education?",
+                "answer": "Student"
+            }
+        ]
+    },
+    {
+        "chunk_id": 3,
+        "metadata": {
+            "context": "Roshan Sham",
+            "page": 1
+        },
+        "qa_pairs": [
+            {
+                "question": "What is Roshan's profession?",
+                "answer": "Solutions Engineer"
+            },
+            {
+                "question": "Who is Roshan working for?",
+                "answer": "JumpCloud"
+            },
+            {
+                "question": "What is Roshan's role at JumpCloud?",
+                "answer": "Solutions Engineer"
+            }
+        ]
+    },
+    {
+        "chunk_id": 4,
+        "metadata": {
+            "context": "Harish Subramanian",
+            "page": 1
+        },
+        "qa_pairs": [
+            {
+                "question": "What is Harish Subramanian's role?",
+                "answer": "Inside Sales Engineer"
+            },
+            {
+                "question": "In what company does Harish Subramanian work?",
+                "answer": "Commvault"
+            }
+        ]
+    },
+    {
+        "chunk_id": 5,
+        "metadata": {
+            "context": "TO DEVOPS",
+            "page": 3
+        },
+        "qa_pairs": [
+            {
+                "question": "What types of skills and competencies does the Dell Technologies Proven Professional Certification program validate?",
+                "answer": "a wide range of skills and competencies across multiple technologies and products"
+            },
+            {
+                "question": "What kind of training and certification paths are offered by Dell Technologies Proven Professional certifications?",
+                "answer": "industry-leading training and certification paths"
+            },
+            {
+                "question": "How do Dell Technologies Proven Professional certifications signal proficiency to colleagues and employers?",
+                "answer": "clearly signal proficiency"
+            }
+        ]
+    },
+    {
+        "chunk_id": 6,
+        "metadata": {
+            "context": "Table of Contents",
+            "page": 4
+        },
+        "qa_pairs": [
+            {
+                "question": "What is the first topic discussed in this section?",
+                "answer": "WHAT IS DEVOPS"
+            },
+            {
+                "question": "What is the title of the book or report this table of contents belongs to?",
+                "answer": "2023 Dell Technologies Proven Professional Knowledge Sharing"
+            },
+            {
+                "question": "How many references are included at the end of this section?",
+                "answer": "19"
+            }
+        ]
+    },
+    {
+        "chunk_id": 7,
+        "metadata": {
+            "context": "ABSTRACT",
+            "page": 5
+        },
+        "qa_pairs": [
+            {
+                "question": "What was initially used in application development?",
+                "answer": "the waterfall model"
+            },
+            {
+                "question": "What methodology split the waterfall model into different sprints and performed multiple iterations?",
+                "answer": "agile methodology"
+            },
+            {
+                "question": "What enabled a single unit to perform continuous development, integration, testing, deployment, and monitoring in software development?",
+                "answer": "DevOps"
+            }
+        ]
+    },
+    {
+        "chunk_id": 8,
+        "metadata": {
+            "context": "WHAT IS DEVOPS",
+            "page": 6
+        },
+        "qa_pairs": [
+            {
+                "question": "What is DevOps?",
+                "answer": "DevOps, essentially an abbreviation of two words- development and operations, is a methodology to manage and monitor the complete lifecycle of application development and deployment by enabling a single team."
+            },
+            {
+                "question": "What are the key components of DevOps?",
+                "answer": "DevOps involves continuous integration, deployment, monitoring, communication, and collaboration to automate and accelerate processes."
+            },
+            {
+                "question": "What is the goal of implementing DevOps?",
+                "answer": "The end goal of DevOps is to deliver software of superior quality and reliability in the shortest period."
+            }
+        ]
+    },
+    {
+        "chunk_id": 9,
+        "metadata": {
+            "context": "HISTORY OF DEVOPS",
+            "page": 8
+        },
+        "qa_pairs": [
+            {
+                "question": "What is the name of the methodology introduced as an alternative to the Waterfall model?",
+                "answer": "Agile approach"
+            },
+            {
+                "question": "When was DevOps formally termed and created?",
+                "answer": "2009 by Patrick Debois"
+            },
+            {
+                "question": "What is referred to as the true meaning of DevOps?",
+                "answer": "A cultural viewpoint - the culture, processes, and mindset used for optimizing and shortening the life cycle of software development with the help of fast feedback loops"
+            }
+        ]
+    },
+    {
+        "chunk_id": 10,
+        "metadata": {
+            "context": "TIMELINE OF DEVOPS",
+            "page": 8
+        },
+        "qa_pairs": [
+            {
+                "question": "What are some drawbacks of the Waterfall Model?",
+                "answer": "Understands the drawbacks on the Waterfall Model"
+            },
+            {
+                "question": "Why did Development and Operations require a large amount of time?",
+                "answer": "Identifies that Development and Operations required large amount of time in comparison to rest"
+            },
+            {
+                "question": "What was compared to be larger than the rest with regards to time?",
+                "answer": "Development and Operations required large amount of time in comparison to rest"
+            }
+        ]
+    },
+    {
+        "chunk_id": 11,
+        "metadata": {
+            "context": "2007",
+            "page": 8
+        },
+        "qa_pairs": [
+            {
+                "question": "Who did you meet in 2007?",
+                "answer": "Shaper"
+            },
+            {
+                "question": "What was the topic of discussion with Shaper in 2007?",
+                "answer": "Understanding Agile Infrastructure"
+            },
+            {
+                "question": "What was one outcome of your work in 2007?",
+                "answer": "Bridging gap between Dev and Ops, terminology used first time"
+            }
+        ]
+    },
+    {
+        "chunk_id": 12,
+        "metadata": {
+            "context": "2008-2009",
+            "page": 8
+        },
+        "qa_pairs": [
+            {
+                "question": "What year was the ideology becoming popular?",
+                "answer": "2008-2009"
+            },
+            {
+                "question": "Who predicted a good future for this ideology?",
+                "answer": "Gartner"
+            },
+            {
+                "question": "Which framework incorporated DevOps in 2008-2009?",
+                "answer": "SAFe"
+            }
+        ]
+    },
+    {
+        "chunk_id": 13,
+        "metadata": {
+            "context": "2010-2015",
+            "page": 8
+        },
+        "qa_pairs": [
+            {
+                "question": "What is considered the new norm for high-performing companies?",
+                "answer": "DevOps"
+            },
+            {
+                "question": "Why was what was state-of-the-art three years ago not good enough for today's business environment?",
+                "answer": "Because it was no longer good enough for today's business environment"
+            },
+            {
+                "question": "What is the current requirement for companies to be high-performing?",
+                "answer": "DevOps is the new norm"
+            }
+        ]
+    },
+    {
+        "chunk_id": 14,
+        "metadata": {
+            "context": "2016",
+            "page": 8
+        },
+        "qa_pairs": [
+            {
+                "question": "What type of approach was introduced in the State of DevOps report?",
+                "answer": "a descriptive, pragmatic approach"
+            },
+            {
+                "question": "How many stages is the 5-stage approach defined as?",
+                "answer": "5"
+            },
+            {
+                "question": "Who sponsored the State of DevOps report?",
+                "answer": "Deloitte"
+            }
+        ]
+    },
+    {
+        "chunk_id": 15,
+        "metadata": {
+            "context": "2018",
+            "page": 8
+        },
+        "qa_pairs": [
+            {
+                "question": "What types of IT functions are being embedded in enterprises?",
+                "answer": "IT functions such as security, privacy, policy, data and controls"
+            },
+            {
+                "question": "What is the name of the cultural shift mentioned in the text?",
+                "answer": "DevOps culture and processes"
+            },
+            {
+                "question": "What types of organizations are embedding IT functions?",
+                "answer": "Enterprises"
+            }
+        ]
+    },
+    {
+        "chunk_id": 16,
+        "metadata": {
+            "context": "2019- present",
+            "page": 9
+        },
+        "qa_pairs": [
+            {
+                "question": "What is the URL to learn more about Dell certification?",
+                "answer": "www.Dell.com/Certification"
+            },
+            {
+                "question": "Where can I learn more about Dell certification?",
+                "answer": "www.Dell.com/Certification"
+            },
+            {
+                "question": "Is there a website where I can learn more about Dell certification?",
+                "answer": "www.Dell.com/Certification"
+            }
+        ]
+    },
+    {
+        "chunk_id": 17,
+        "metadata": {
+            "context": "LIFECYCLE OF DEVOPS",
+            "page": 11
+        },
+        "qa_pairs": [
+            {
+                "question": "What is the first stage of the DevOps Lifecycle?",
+                "answer": "Plan"
+            },
+            {
+                "question": "What is the purpose of the 'Test' stage in the DevOps Lifecycle?",
+                "answer": "To ensure no bugs and return if found"
+            },
+            {
+                "question": "What tool helps with continuous integration and deployment (CICD) in the DevOps Lifecycle?",
+                "answer": "Jenkins"
+            }
+        ]
+    },
+    {
+        "chunk_id": 18,
+        "metadata": {
+            "context": "BENEFITS OF DEVOPS",
+            "page": 12
+        },
+        "qa_pairs": [
+            {
+                "question": "What is one benefit of leveraging DevOps in an organization?",
+                "answer": "innovating quickly, adjusting to shifting market needs, and increasing effectiveness"
+            },
+            {
+                "question": "How can speeding up releases contribute to a competitive edge?",
+                "answer": "by delivering products to the end-users quicker"
+            },
+            {
+                "question": "What is one way DevOps promotes reliability in application updates and infrastructure changes?",
+                "answer": "enforcing deployment reliably and efficiently while providing end-users with a consistent experience"
+            }
+        ]
+    },
+    {
+        "chunk_id": 19,
+        "metadata": {
+            "context": "INDUSTRY PRACTICES USING AZURE DEVOPS",
+            "page": 14
+        },
+        "qa_pairs": [
+            {
+                "question": "What is one advantage of designing and developing cloud applications?",
+                "answer": "It provides an excellent advantage to any organization."
+            },
+            {
+                "question": "What tool helps in managing Azure blob storage by creating containers, retrieving URLs and managing blobs?",
+                "answer": "Azure Blob Studio"
+            },
+            {
+                "question": "What is the recommended option for creating, managing, and deploying application containers on Microsoft Azure?",
+                "answer": "Docker"
+            }
+        ]
+    },
+    {
+        "chunk_id": 20,
+        "metadata": {
+            "context": "WHAT IS DEVSECOPS?",
+            "page": 15
+        },
+        "qa_pairs": [
+            {
+                "question": "What is the primary goal of DevSecOps?",
+                "answer": "Integrating security into continuous integration, continuous delivery, and continuous deployment."
+            },
+            {
+                "question": "How does DevSecOps involve IT tools and workflows?",
+                "answer": "By integrating IT tools and automating project management workflows."
+            },
+            {
+                "question": "What is one way to reduce the surface area of vulnerabilities in software development lifecycle?",
+                "answer": "Introducing security throughout the software development lifecycle"
+            }
+        ]
+    },
+    {
+        "chunk_id": 21,
+        "metadata": {
+            "context": "PRESENT-DAY UTILIZATION PROS AND CONS",
+            "page": 15
+        },
+        "qa_pairs": [
+            {
+                "question": "What is being discussed in this section?",
+                "answer": "The pros and cons of DevOps"
+            },
+            {
+                "question": "Is every field in IT affected by DevOps?",
+                "answer": "Yes"
+            },
+            {
+                "question": "What are the advantages and disadvantages of DevOps explored in this section?",
+                "answer": "Some known advantages and disadvantages"
+            }
+        ]
+    },
+    {
+        "chunk_id": 22,
+        "metadata": {
+            "context": "ADVANTAGES OF DEVOPS",
+            "page": 16
+        },
+        "qa_pairs": [
+            {
+                "question": "What is one benefit of using DevOps?",
+                "answer": "Faster product release and time to market"
+            },
+            {
+                "question": "How does DevOps simplify the process for developers and operations?",
+                "answer": "The process is simplified with the indulgence of limited focus areas"
+            },
+            {
+                "question": "What can be expected as a result of having a practical and motivated workforce working with high efficiency?",
+                "answer": "Increased deployment success rates, product quality, and flexibility in support releases"
+            }
+        ]
+    },
+    {
+        "chunk_id": 23,
+        "metadata": {
+            "context": "DRAWBACKS OF DEVOPS",
+            "page": 17
+        },
+        "qa_pairs": [
+            {
+                "question": "What is a major challenge in implementing DevOps due to cloud complexity?",
+                "answer": "The infrastructure test process is complex, requiring an in-depth understanding of integration and orchestration workflows."
+            },
+            {
+                "question": "Why might organizations lower business security when prioritizing speed over security in DevOps?",
+                "answer": "One tends to lower business security by outsourcing DevOps operations."
+            },
+            {
+                "question": "What is a potential risk during the transition to implementing DevOps, according to the text?",
+                "answer": "Potentially risking downtime"
+            }
+        ]
+    },
+    {
+        "chunk_id": 24,
+        "metadata": {
+            "context": "FUTURE SCOPE OF DEVOPS",
+            "page": 18
+        },
+        "qa_pairs": [
+            {
+                "question": "What are some examples of industries that have adopted DevOps models?",
+                "answer": "IT Industry, Banking, Healthcare"
+            },
+            {
+                "question": "What is one way DevOps can benefit the banking and finance sector?",
+                "answer": "By getting streamlined feedback loops and frequent software releases of their banking applications"
+            },
+            {
+                "question": "What type of data management can DevOps toolchains handle in the healthcare industry?",
+                "answer": "Efficient data pipelines and large data applications"
+            }
+        ]
+    },
+    {
+        "chunk_id": 25,
+        "metadata": {
+            "context": "CONCLUSION",
+            "page": 19
+        },
+        "qa_pairs": [
+            {
+                "question": "What is the main goal of constant updates in software development?",
+                "answer": "To keep up with the need for faster, more frequent updates in an ever-changing industry"
+            },
+            {
+                "question": "Why are businesses demanding better products?",
+                "answer": "To be more competitive in their respective industries"
+            },
+            {
+                "question": "What is the future of DevOps?",
+                "answer": "Bright, with constant evolution of new tools and technologies"
+            }
+        ]
+    },
+    {
+        "chunk_id": 26,
+        "metadata": {
+            "context": "REFERENCES",
+            "page": 19
+        },
+        "qa_pairs": [
+            {
+                "question": "What is the title of the first reference?",
+                "answer": "DevOps"
+            },
+            {
+                "question": "When was the article 'A Brief History of Devops [With Infographic]' accessed?",
+                "answer": "17 Jan. 2023"
+            },
+            {
+                "question": "Who wrote the article 'The Essential Steps to Building Your Own DevOps Pipeline'?",
+                "answer": "Eyal Katz"
+            }
+        ]
+    }
+]
